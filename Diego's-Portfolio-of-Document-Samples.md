@@ -11,3 +11,4 @@ Here is my documentation
 
 ![This is a Sloth](https://github.com/DiegoLimon/technical-writing-samples/blob/main/sloth.webp)
 
+Do you have questions about Sloths? contact me! [coyote.mx@hotmail.com](mailto:coyote.mx@hotmail.com)
