@@ -26,6 +26,10 @@ Here is my documentation
 # Image
 ![This is a Sloth](https://github.com/DiegoLimon/technical-writing-samples/blob/main/sloth.webp)
 
+<div align="left">
+  <a href="https://www.youtube.com/watch?v=dS50n8eDyB0"><img src="https://img.youtube.com/vi/dS50n8eDyB0/0.jpg" alt="IMAGE ALT TEXT"></a>
+</div>
+
 # Mailto-link
 Do you have questions about Sloths? contact me! [coyote.mx@hotmail.com](mailto:coyote.mx@hotmail.com)
 
